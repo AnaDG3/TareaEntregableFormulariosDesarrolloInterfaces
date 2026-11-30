@@ -1,14 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/material.dart';
+
 import 'primera_pantalla.dart';
 
 void main() => runApp(
   const MaterialApp(
-    debugShowCheckedModeBanner: false, // Opcional: quita la etiqueta de debug
+    debugShowCheckedModeBanner: false,
+    // Opcional: quita la etiqueta de debug
     home: PrimeraPantalla(),
   ),
 );
-
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});

@@ -63,12 +63,15 @@ class _PrimeraPantallaForm extends State<PrimeraPantalla> {
                 children: [
                   Center(
                     child: SizedBox(
-                      height: MediaQuery.of(context).size.height * 0.50, //le estamos diciendo que ocupe siempre el 45% de la pantalla
+                      height: MediaQuery.of(context).size.height * 0.50,
+                      //le estamos diciendo que ocupe siempre el 45% de la pantalla
                       child: Image.asset("assets/images/gato.jpg"),
                     ),
                   ),
                   Padding(
-                    padding: EdgeInsets.all(MediaQuery.of(context).size.height * 0.02,),
+                    padding: EdgeInsets.all(
+                      MediaQuery.of(context).size.height * 0.02,
+                    ),
                     child: TextFormField(
                       keyboardType: TextInputType.name,
                       decoration: const InputDecoration(
@@ -132,11 +135,10 @@ class _PrimeraPantallaForm extends State<PrimeraPantalla> {
                           print("We are right!");
                           _formKey.currentState!.save();
                           Navigator.push(
-                              context,
-                              MaterialPageRoute(
-                                builder: (context) =>
-                                    SegundaPantalla(),
-                              )
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => SegundaPantalla(),
+                            ),
                           );
                         }
                       },
