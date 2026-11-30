@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tarea_entregable_formularios/segunda_pantalla.dart';
 
 //Nos creamos un enumerado para definir los radiobuttons
 enum TheColors { red, blue }
@@ -130,6 +131,13 @@ class _PrimeraPantallaForm extends State<PrimeraPantalla> {
                         if (_formKey.currentState!.validate()) {
                           print("We are right!");
                           _formKey.currentState!.save();
+                          Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (context) =>
+                                    SegundaPantalla(),
+                              )
+                          );
                         }
                       },
                       style: ElevatedButton.styleFrom(
